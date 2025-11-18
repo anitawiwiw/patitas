@@ -1,0 +1,8 @@
+{
+    "inventory": {
+        "palo": true,
+        "llave": true,
+        "hueso": true
+    },
+    "flags": {}
+}

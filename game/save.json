@@ -1,0 +1,11 @@
+{
+  "inventory": {
+    "palo": true,
+    "llave": true,
+    "hueso": true,
+    "pañuelo": true
+  },
+  "flags": {
+    "level1_done": true
+  }
+}

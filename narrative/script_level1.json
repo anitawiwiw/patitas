@@ -1,0 +1,76 @@
+{
+"intro1": [
+  "Tobi despierta lentamente...",
+  "El aire es frío, el parque está en silencio."
+],
+
+"intro2": [
+  "El olor de las hojas húmedas le trae un recuerdo: Clara.",
+  "Su risa, su voz… pero algo está mal.",
+  "Tobi siente que debe encontrar pistas. Clara lo necesita."
+]
+,
+
+  "hint_palo": "Siento un olor extraño detrás de unos arbustos. Quizás haya algo enterrado cerca del columpio roto.",
+  "palo": [
+    "Entre los arbustos, Tobi encuentra un palo viejo.",
+    "No es un simple palo... huele a tierra removida recientemente.",
+    "Quizás alguien estuvo cavando cerca del columpio."
+  ],
+
+  "hint_rastro": "El columpio cruje con el viento; la tierra a sus pies parece removida.",
+  "rastro": [
+    "Tobi rasca con el palo y descubre una zona con tierra removida.",
+    "Algo metálico asoma entre las hojas."
+  ],
+
+  "hint_llave": "Un brillo pequeño asoma bajo las hojas, junto a la zona del columpio.",
+  "llave": [
+    "Tobi desentierra una llave oxidada.",
+    "Es pequeña, frágil… pero muy antigua.",
+    "El olor del metal le resulta familiar."
+  ],
+
+  "hint_caja": "Una caja vieja está escondida entre maderas húmedas, cerca del sendero.",
+  "caja": [
+    "Encuentra una vieja caja de madera, cubierta de moho.",
+    "Está asegurada con un candado.",
+    "La llave encaja perfectamente...",
+    "Dentro, un hueso. Pero no un hueso cualquiera.",
+    "Tobi lo reconoce. Es de Bruno, su viejo amigo."
+  ],
+
+  "hint_bruno": "Bruno está cerca; su olor llega entre los árboles.",
+  "bruno_first": [
+    "Bruno se acerca con cautela...",
+    "Bruno: 'Tobi... creí que no volverías nunca.'",
+    "Bruno: 'Escucha, amigo… perdí algo importante.'",
+    "Bruno: 'Si lo encuentras, te ayudaré a seguir el camino hacia Clara.'"
+  ],
+
+  "bruno_needs": [
+    "Bruno: 'Amigo... aún no tienes lo que necesito.'",
+    "Bruno: 'Busca mejor entre los árboles y donde el columpio está roto.'"
+  ],
+
+  "bruno_found": [
+    "Bruno finalmente reconoce a Tobi.",
+    "Le quita el hueso con cuidado...",
+    "Y deja caer algo envuelto en tela."
+  ],
+
+  "hint_trapo": "Algo rosa sobresale entre los troncos caídos, pero puede que haya uno falso.",
+  "hint_trapo_false": "Este trozo de tela parece viejo y sucio; no huele a Clara.",
+  "trapo": [
+    "El pañuelo rosado huele claramente a Clara.",
+    "Tobi siente una punzada en el pecho… su amiga estuvo aquí.",
+    "Hace poco."
+  ],
+
+  "end_level": [
+    "Tobi alza la cabeza. Un ruido lejano rompe el silencio.",
+    "Un ladrido. No es Bruno.",
+    "El corazón de Tobi late más rápido. Clara debe estar cerca.",
+    "Fin del Nivel 1"
+  ]
+}

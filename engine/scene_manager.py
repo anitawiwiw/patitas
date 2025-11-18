@@ -1,51 +1,72 @@
 import pygame
-from settings import PALETTE
-
-class Scene:
-    def __init__(self, manager):
-        self.manager = manager
-    def on_enter(self): pass
-    def on_exit(self): pass
-    def handle_event(self, event): pass
-    def update(self, dt): pass
-    def draw(self): pass
+import pygame
 
 class SceneManager:
+    """Gestor simple de escenas en pila.
+    Cada escena debe exponer: handle_event(event), update(dt), draw()
+    """
     def __init__(self, screen):
         self.screen = screen
-        self.stack = []
+        self._stack = []
 
+    # pila de escenas
     def push(self, scene):
-        if self.stack:
-            self.stack[-1].on_exit()
-        self.stack.append(scene)
-        scene.on_enter()
+        """Agrega escena encima. scene recibe manager en su constructor opcional."""
+        self._stack.append(scene)
+        # si la escena tiene método on_enter, llámalo
+        if hasattr(scene, "on_enter"):
+            try:
+                scene.on_enter()
+            except Exception:
+                pass
 
     def pop(self):
-        if self.stack:
-            self.stack[-1].on_exit()
-            self.stack.pop()
-            if self.stack:
-                self.stack[-1].on_enter()
+        if not self._stack:
+            return
+        top = self._stack.pop()
+        if hasattr(top, "on_exit"):
+            try:
+                top.on_exit()
+            except Exception:
+                pass
+        return top
 
     def replace(self, scene):
+        """Reemplaza la escena superior por otra."""
         self.pop()
         self.push(scene)
 
     def current(self):
-        return self.stack[-1] if self.stack else None
+        return self._stack[-1] if self._stack else None
 
     def handle_event(self, event):
-        # ✅ Delegar los eventos a la escena actual; NO cerrar el juego aquí
-        if self.current():
-            self.current().handle_event(event)
+        cur = self.current()
+        if not cur:
+            return
+        # primero la escena
+        try:
+            cur.handle_event(event)
+        except Exception:
+            pass
+        # opcionalmente botones o UI global podrían manejarse aquí
 
     def update(self, dt):
-        if self.current():
-            self.current().update(dt)
+        cur = self.current()
+        if not cur:
+            return
+        try:
+            cur.update(dt)
+        except Exception as e:
+            # evitar que un fallo rompa todo
+            print("Error update scene:", e)
 
     def draw(self):
-        if self.current():
-            self.current().draw()
-        else:
-            self.screen.fill(PALETTE["bg"])
+        cur = self.current()
+        if not cur:
+            # limpiar pantalla
+            self.screen.fill((0,0,0))
+            return
+        try:
+            cur.draw()
+        except Exception as e:
+            print("Error draw scene:", e)

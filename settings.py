@@ -1,13 +1,20 @@
-WIDTH, HEIGHT = 960, 540
-TITLE = "Pequeña Fortuna (demo)"
-FPS = 60
+# === Ajustes globales ===
 
-# Colores suaves - estilo cozy
+WIDTH  = 1280
+HEIGHT = 720
+TITLE  = "Huella del Recuerdo"
+FPS    = 60
+
+# Paleta de colores usada por interfaz y narrador
 PALETTE = {
-    "bg": (238, 242, 243),
-    "ink": (55, 65, 81),
-    "accent": (145, 180, 170),
-    "accent2": (180, 160, 190),
-    "shadow": (200, 208, 210),
-    "white": (255, 255, 255),
+    "white":  (255, 255, 255),
+    "black":  (0, 0, 0),
+    "shadow": (35, 35, 40),
+    "accent": (85, 120, 160),
+    "accent2":(115, 150, 200)
 }
+
+# Paths principales
+ASSETS_IMAGES = "assets/images/"
+ASSETS_AUDIO  = "assets/audio/"
+ASSETS_FONTS  = "assets/fonts/"
